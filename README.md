@@ -1,4 +1,4 @@
-# LogarithmicLoopComplexity
+# logarithmic-loop-complexity
 
 ![File Type](https://img.shields.io/badge/File-PDF-red)
 ![Document](https://img.shields.io/badge/Type-Academic%20Article-blue)
